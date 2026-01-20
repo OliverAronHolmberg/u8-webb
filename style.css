@@ -1,0 +1,71 @@
+body{
+    margin: 0rem;
+    height: 100vh;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-inline: 1rem;
+    margin: 0rem;
+    background-color: aliceblue;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 1.2rem;
+}
+
+ul{
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+    
+}
+
+
+main{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10rem;
+    height: stretch;
+    
+
+}
+
+.image-div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.text-div{
+    width: 25rem;
+
+}
+
+
+.image{
+    border-radius: 100%;
+    animation: ease_in 1.5s ease-in-out forwards;
+    max-width: 100%;
+    height: auto;
+    
+}
+
+
+    
+
+
+@keyframes ease_in {
+
+    0%{
+        transform: translateX(100%);
+        opacity: 0%;
+    }
+
+    100%{
+        transform: translateX(0%);
+        opacity: 100%;
+    }
+}
+
